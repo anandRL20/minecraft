@@ -1,45 +1,105 @@
-[16:13:17] [Server thread/INFO]: Starting minecraft server version 1.12.2
-[16:13:17] [Server thread/INFO]: Loading properties
-[16:13:17] [Server console handler/ERROR]: [TerminalConsole] Failed to read console input
-java.io.IOException: The handle is invalid
-	at java.io.FileInputStream.readBytes(Native Method) ~[?:?]
-	at java.io.FileInputStream.read(FileInputStream.java:276) ~[?:?]
-	at java.io.BufferedInputStream.read1(BufferedInputStream.java:282) ~[?:?]
-	at java.io.BufferedInputStream.read(BufferedInputStream.java:343) ~[?:?]
-	at sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:287) ~[?:?]
-	at sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:330) ~[?:?]
-	at sun.nio.cs.StreamDecoder.read(StreamDecoder.java:190) ~[?:?]
-	at java.io.InputStreamReader.read(InputStreamReader.java:177) ~[?:?]
-	at java.io.BufferedReader.fill(BufferedReader.java:162) ~[?:?]
-	at java.io.BufferedReader.readLine(BufferedReader.java:329) ~[?:?]
-	at java.io.BufferedReader.readLine(BufferedReader.java:396) ~[?:?]
-	at net.minecrell.terminalconsole.SimpleTerminalConsole.readCommands(SimpleTerminalConsole.java:179) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecrell.terminalconsole.SimpleTerminalConsole.start(SimpleTerminalConsole.java:142) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.DedicatedServer$2.run(DedicatedServer.java:77) ~[patched_1.12.2.jar:git-Paper-1620]
-	Suppressed: java.io.IOException: The handle is invalid
-		at java.io.FileDescriptor.close0(Native Method) ~[?:?]
-		at java.io.FileDescriptor.close(FileDescriptor.java:297) ~[?:?]
-		at java.io.FileInputStream$1.close(FileInputStream.java:459) ~[?:?]
-		at java.io.FileDescriptor.closeAll(FileDescriptor.java:355) ~[?:?]
-		at java.io.FileInputStream.close(FileInputStream.java:457) ~[?:?]
-		at java.io.BufferedInputStream.close(BufferedInputStream.java:481) ~[?:?]
-		at sun.nio.cs.StreamDecoder.implClose(StreamDecoder.java:382) ~[?:?]
-		at sun.nio.cs.StreamDecoder.close(StreamDecoder.java:211) ~[?:?]
-		at java.io.InputStreamReader.close(InputStreamReader.java:192) ~[?:?]
-		at java.io.BufferedReader.close(BufferedReader.java:525) ~[?:?]
-		at net.minecrell.terminalconsole.SimpleTerminalConsole.readCommands(SimpleTerminalConsole.java:182) ~[patched_1.12.2.jar:git-Paper-1620]
-		at net.minecrell.terminalconsole.SimpleTerminalConsole.start(SimpleTerminalConsole.java:142) ~[patched_1.12.2.jar:git-Paper-1620]
-		at net.minecraft.server.v1_12_R1.DedicatedServer$2.run(DedicatedServer.java:77) ~[patched_1.12.2.jar:git-Paper-1620]
-[16:13:17] [Server thread/INFO]: Default game type: SURVIVAL
-[16:13:18] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
-[16:13:18] [Server thread/INFO]: Debug logging is disabled
-[16:13:18] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[16:13:18] [Server thread/INFO]: Using 4 threads for Netty based IO
-[16:13:18] [Server thread/INFO]: Generating keypair
-[16:13:18] [Server thread/INFO]: Starting Minecraft server on *:25565
-[16:13:18] [Server thread/INFO]: Using default channel type
-[16:13:18] [Server thread/WARN]: **** FAILED TO BIND TO PORT!
-[16:13:18] [Server thread/WARN]: The exception was: java.net.BindException: Address already in use: bind
-[16:13:18] [Server thread/WARN]: Perhaps a server is already running on that port?
-[16:13:18] [Server thread/INFO]: Stopping server
-[16:13:18] [Server thread/INFO]: Saving players
+[16:15:52] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[16:15:52] [Server thread/INFO]: Loading properties
+[16:15:52] [Server thread/INFO]: Default game type: SURVIVAL
+[16:15:52] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[16:15:52] [Server thread/INFO]: Debug logging is disabled
+[16:15:52] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[16:15:52] [Server thread/INFO]: Using 4 threads for Netty based IO
+[16:15:52] [Server thread/INFO]: Generating keypair
+[16:15:52] [Server thread/INFO]: Starting Minecraft server on *:25565
+[16:15:52] [Server thread/INFO]: Using default channel type
+[16:15:52] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[16:15:52] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[16:15:52] [Server thread/INFO]: Preparing level "world"
+[16:15:52] [Server thread/INFO]: -------- World Settings For [world] --------
+[16:15:52] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[16:15:52] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[16:15:52] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[16:15:52] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[16:15:52] [Server thread/INFO]: Item Merge Radius: 2.5
+[16:15:52] [Server thread/INFO]: Item Despawn Rate: 6000
+[16:15:52] [Server thread/INFO]: View Distance: 10
+[16:15:52] [Server thread/INFO]: Experience Merge Radius: 3.0
+[16:15:52] [Server thread/INFO]: Mob Spawn Range: 4
+[16:15:52] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[16:15:52] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[16:15:52] [Server thread/INFO]: Cane Growth Modifier: 100%
+[16:15:52] [Server thread/INFO]: Melon Growth Modifier: 100%
+[16:15:52] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[16:15:52] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[16:15:52] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[16:15:52] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[16:15:52] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[16:15:52] [Server thread/INFO]: Vine Growth Modifier: 100%
+[16:15:52] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[16:15:52] [Server thread/INFO]: Structure Info Saving: true
+[16:15:52] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[16:15:52] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[16:15:52] [Server thread/INFO]: Random Lighting Updates: false
+[16:15:52] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[16:15:52] [Server thread/INFO]: Max TNT Explosions: 100
+[16:15:52] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[16:15:53] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[16:15:53] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[16:15:53] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[16:15:53] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[16:15:53] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[16:15:53] [Server thread/INFO]: Item Merge Radius: 2.5
+[16:15:53] [Server thread/INFO]: Item Despawn Rate: 6000
+[16:15:53] [Server thread/INFO]: View Distance: 10
+[16:15:53] [Server thread/INFO]: Experience Merge Radius: 3.0
+[16:15:53] [Server thread/INFO]: Mob Spawn Range: 4
+[16:15:53] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[16:15:53] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Cane Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Melon Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Vine Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Structure Info Saving: true
+[16:15:53] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[16:15:53] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[16:15:53] [Server thread/INFO]: Random Lighting Updates: false
+[16:15:53] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[16:15:53] [Server thread/INFO]: Max TNT Explosions: 100
+[16:15:53] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[16:15:53] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[16:15:53] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[16:15:53] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[16:15:53] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[16:15:53] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[16:15:53] [Server thread/INFO]: Item Merge Radius: 2.5
+[16:15:53] [Server thread/INFO]: Item Despawn Rate: 6000
+[16:15:53] [Server thread/INFO]: View Distance: 10
+[16:15:53] [Server thread/INFO]: Experience Merge Radius: 3.0
+[16:15:53] [Server thread/INFO]: Mob Spawn Range: 4
+[16:15:53] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[16:15:53] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Cane Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Melon Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Vine Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[16:15:53] [Server thread/INFO]: Structure Info Saving: true
+[16:15:53] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[16:15:53] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[16:15:53] [Server thread/INFO]: Random Lighting Updates: false
+[16:15:53] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[16:15:53] [Server thread/INFO]: Max TNT Explosions: 100
+[16:15:53] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[16:15:53] [Server thread/INFO]: Preparing start region for level 0 (Seed: 5072593449505499943)
+[16:15:54] [Server thread/INFO]: Preparing spawn area: 11%
+[16:15:55] [Server thread/INFO]: Preparing spawn area: 27%
+[16:15:56] [Server thread/INFO]: Preparing start region for level 1 (Seed: 5072593449505499943)
+[16:15:57] [Server thread/INFO]: Preparing spawn area: 36%
+[16:15:57] [Server thread/INFO]: Preparing start region for level 2 (Seed: 5072593449505499943)
+[16:15:58] [Server thread/INFO]: Done (5.546s)! For help, type "help" or "?"
+[16:15:58] [Server thread/INFO]: Timings Reset
